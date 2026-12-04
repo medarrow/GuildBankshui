@@ -1,0 +1,4 @@
+dist/
+# shows a character name and chat; kept local
+screenshots/guildbankshui-scene.png
+__pycache__/

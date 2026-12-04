@@ -1,0 +1,13 @@
+## Interface: 11200
+## Title: GuildBankshui
+## Notes: |cffdb4e97Feng shui for your guild bank|r|nA Bagshui-style window for the Turtle WoW guild bank: items sorted into category groups, search, all tabs at once.
+## Author: medarrow
+## Version: 1.0.0
+## X-Website: https://github.com/medarrow/GuildBankshui
+## X-License: MIT
+## OptionalDeps: Bagshui, pfUI, GW2_UI
+## SavedVariables: GuildBankshuiDB
+
+Layout.lua
+Categories.lua
+GuildBankshui.lua
